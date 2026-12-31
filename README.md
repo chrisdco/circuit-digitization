@@ -17,22 +17,23 @@ not have.
 
 ## Paper
 
-This repository contains the code and benchmark for:
+Published in IEEE Access, vol. 14, 2026: **[From Hand-Drawn Schematics to Structural Circuit Netlists: A Deterministic Pipeline With Endpoint-Graph Wire Joining and a Human-Verified Connectivity Benchmark](https://doi.org/10.1109/ACCESS.2026.3758721)**.
 
-> **From Hand-Drawn Schematics to SPICE Netlists: A Deterministic Pipeline with Endpoint-Graph
-> Wire Joining and a Human-Verified Connectivity Benchmark.**
-> Under review at IEEE Access (2026).
+> This is my fork, from before the final revision, so some numbers below differ from the published ones. The current code and results are in [boscochanam/circuit-digitization](https://github.com/boscochanam/circuit-digitization).
 
 ### How to cite
 
 ```bibtex
 @article{chanam2026handdrawn,
-  title   = {From Hand-Drawn Schematics to SPICE Netlists: A Deterministic Pipeline
-             with Endpoint-Graph Wire Joining and a Human-Verified Connectivity Benchmark},
+  title   = {From Hand-Drawn Schematics to Structural Circuit Netlists: A Deterministic Pipeline
+             With Endpoint-Graph Wire Joining and a Human-Verified Connectivity Benchmark},
   author  = {Chanam, Bosco and Dcosta, Chris and Talupuri, Pranavesh Kumar and
              Chiwhane, Shwetambari and Singh, Ashay Kumar and Das, Arghadeep},
+  journal = {IEEE Access},
+  volume  = {14},
+  pages   = {193172--193186},
   year    = {2026},
-  note    = {Under review at IEEE Access}
+  doi     = {10.1109/ACCESS.2026.3758721}
 }
 ```
 
